@@ -22,5 +22,13 @@
             "email": "grogu.power@gmail.com"
         }
     ],
-    "minimum-stablity": "dev"
+    "minimum-stablity": "dev",
+    "require-dev": {
+        "phpunit/phpunit": "^10.5|^11.0"
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Ahrom\\AhromSms\\Tests\\": "tests/"
+        }
+    }
 }
